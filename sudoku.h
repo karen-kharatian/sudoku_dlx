@@ -5,9 +5,9 @@
 	
 	Copyright (c) 2026 Karen Kharatian
 
-	https://github.com/KarenKharatian
-	https://royalxxx.itch.io
-	https://sourceforge.net/u/royal-x
+	https://github.com/karen-kharatian
+	https://k-soft.itch.io
+	https://sourceforge.net/u/k-soft
 	
 	Permission is hereby granted, free of charge, to any person obtaining a copy
 	of this software and associated documentation files (the "Software"), to deal
