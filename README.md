@@ -150,13 +150,13 @@ The name "Dancing Links" comes from the way pointers appear to "dance" as they'r
 
 MIT License
 
-Copyright (c) 2026 Royal_X
+Copyright (c) 2026 Karen Kharatian
 
-https://github.com/RoyalXXX
+https://github.com/karen-kharatian
 
-https://royalxxx.itch.io
+https://k-soft.itch.io
 
-https://sourceforge.net/u/royal-x
+https://sourceforge.net/u/k-soft
 
 Permission is hereby granted, free of charge, to any person obtaining a copy
 of this software and associated documentation files (the "Software"), to deal
